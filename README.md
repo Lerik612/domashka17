@@ -27,7 +27,7 @@ repeats = {10000, 100, 3}. Маленькие массивы сортируют�
 одинаково, поэтому не мешает их сравнению. При ошибке выделения памяти
 программа выводит error и завершается.
 3. Блок-схема и код
-![Блок-схема]()
+![Блок-схема](https://github.com/Lerik612/domashka17/blob/master/block-schema.png)
 ```c
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
